@@ -1,13 +1,13 @@
 Welcome to the task wiki!
 # 重要資料
-- スライド
+- スライド  
 https://docs.google.com/presentation/d/1p-Ryf1dRcPyLuMXv9WUHjrPn3BfQKcSNBNehfs8mqSI/edit  
 
-- figma
+- figma  
 https://www.figma.com/file/ZHiGOSiaGfKSyNvFBYbw63/WEB%E3%82%A2%E3%83%97%E3%83%AA?type=design&node-id=20-411&mode=design&t=pfpN6BgL5kJzHGJH-0  
 
-- チーム開発説明
+- チーム開発説明  
 https://github.com/APPRENTICE-jp/apprentice/blob/4th/curriculum/TEAM_DEV_1.md  
 
-- フロントエンドタスクだし
+- フロントエンドタスクだし  
 https://kindhearted-mink-9f8.notion.site/1191495f891742b79559b596f67344ba  
