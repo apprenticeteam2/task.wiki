@@ -7,4 +7,4 @@ ruby + mysqlのコンテナを起動
 https://zenn.dev/yuma_ito_bd/scraps/1adb89dfe0661c
 
 # タスク
-- []コンテナの永続化
+- [ ] コンテナの永続化
