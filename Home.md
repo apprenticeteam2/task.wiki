@@ -22,3 +22,8 @@ https://visualstudio.microsoft.com/ja/services/live-share/
 https://qiita.com/azu369yu/items/3d8e7df610fe35dc1ad3
 
 # スケジュール
+3/31 プレゼン  
+3/30 プレゼン準備 残り11日
+3/24 締め切り 残り5日  
+3/23 実装 残り4日
+実装 7d 3/23 ※実装優先
